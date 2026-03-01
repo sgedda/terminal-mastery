@@ -1,0 +1,196 @@
+* {
+  box-sizing: border-box;
+}
+
+.app {
+  display: flex;
+  min-height: 100vh;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.app-loading,
+.app-error {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 2rem;
+}
+
+.app-error {
+  color: #c00;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 280px;
+  min-width: 280px;
+  padding: 1.5rem 1rem;
+  background: #1a1d23;
+  color: #e4e6eb;
+}
+
+.sidebar-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin: 0 0 0.25rem 0;
+}
+
+.sidebar-desc {
+  font-size: 0.85rem;
+  color: #9ca3af;
+  margin: 0 0 1.5rem 0;
+}
+
+.nav-section {
+  margin-bottom: 1.5rem;
+}
+
+.nav-section-title {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #9ca3af;
+  margin: 0 0 0.5rem 0;
+  padding: 0 0.5rem;
+}
+
+.nav-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-item {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 0.5rem 0.75rem;
+  margin-bottom: 2px;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  color: #e4e6eb;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.nav-item:hover {
+  background: #2d323b;
+}
+
+.nav-item.active {
+  background: #3b82f6;
+  color: #fff;
+}
+
+/* Main content */
+.content {
+  flex: 1;
+  padding: 2rem 3rem;
+  background: #0f1114;
+  color: #e4e6eb;
+  overflow: auto;
+}
+
+.content-placeholder {
+  color: #6b7280;
+  padding: 2rem;
+}
+
+/* Markdown */
+.markdown-body {
+  max-width: 720px;
+  line-height: 1.6;
+}
+
+.markdown-body h1 {
+  font-size: 1.75rem;
+  margin: 0 0 1rem 0;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid #2d323b;
+}
+
+.markdown-body h2 {
+  font-size: 1.25rem;
+  margin: 1.5rem 0 0.75rem 0;
+  color: #d1d5db;
+}
+
+.markdown-body h3 {
+  font-size: 1.05rem;
+  margin: 1.25rem 0 0.5rem 0;
+}
+
+.markdown-body p {
+  margin: 0 0 0.75rem 0;
+  color: #d1d5db;
+}
+
+.markdown-body ul,
+.markdown-body ol {
+  margin: 0 0 1rem 0;
+  padding-left: 1.5rem;
+  color: #d1d5db;
+}
+
+.markdown-body li {
+  margin-bottom: 0.25rem;
+}
+
+.markdown-body code {
+  font-family: ui-monospace, monospace;
+  font-size: 0.9em;
+  background: #1f2937;
+  padding: 0.15em 0.4em;
+  border-radius: 4px;
+  color: #fbbf24;
+}
+
+.markdown-body pre {
+  margin: 1rem 0;
+  padding: 1rem;
+  background: #1a1d23;
+  border-radius: 8px;
+  overflow-x: auto;
+}
+
+.markdown-body pre code {
+  background: none;
+  padding: 0;
+  color: #e4e6eb;
+  font-size: 0.85rem;
+}
+
+.markdown-body table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 1rem 0;
+}
+
+.markdown-body th,
+.markdown-body td {
+  border: 1px solid #2d323b;
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+}
+
+.markdown-body th {
+  background: #1f2937;
+  color: #d1d5db;
+  font-weight: 600;
+}
+
+.markdown-body strong {
+  color: #f3f4f6;
+}
+
+.markdown-body a {
+  color: #60a5fa;
+}
+
+.markdown-body a:hover {
+  text-decoration: underline;
+}

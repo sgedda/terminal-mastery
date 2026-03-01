@@ -1,0 +1,24 @@
+{
+  "title": "Terminal Mastery",
+  "sections": [
+    {
+      "id": "git",
+      "title": "Git",
+      "items": [
+        { "id": "01-branch-commit-push", "title": "Create branch, commit, and push", "file": "git/01-branch-commit-push.md" },
+        { "id": "02-staging-remotes-branches", "title": "Staging, remotes, and branches", "file": "git/02-staging-remotes-branches.md" },
+        { "id": "03-cherry-pick-and-rebase", "title": "Cherry-pick and rebase", "file": "git/03-cherry-pick-and-rebase.md" },
+        { "id": "04-undo-and-reset", "title": "Undo and reset", "file": "git/04-undo-and-reset.md" }
+      ]
+    },
+    {
+      "id": "linux",
+      "title": "Linux",
+      "items": [
+        { "id": "01-essentials", "title": "Essentials", "file": "linux/01-essentials.md" },
+        { "id": "02-files-and-streams", "title": "Files and streams", "file": "linux/02-files-and-streams.md" },
+        { "id": "03-processes-and-jobs", "title": "Processes and jobs", "file": "linux/03-processes-and-jobs.md" }
+      ]
+    }
+  ]
+}
